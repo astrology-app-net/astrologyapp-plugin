@@ -1,0 +1,18 @@
+{
+  "name": "astrologyapp",
+  "displayName": "AstrologyApp",
+  "version": "1.0.0",
+  "description": "Astrology from your real birth chart: today's sky, the year ahead, best days for a plan, and compatibility, read by Claude as your personal astrologer.",
+  "author": {
+    "name": "AstrologyApp",
+    "email": "support@astrologyapp.net",
+    "url": "https://www.astrologyapp.net"
+  },
+  "homepage": "https://www.astrologyapp.net",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://www.astrologyapp.net/en/mcp",
+  "supportUrl": "https://www.astrologyapp.net/en/contact",
+  "privacyPolicyUrl": "https://www.astrologyapp.net/en/privacy-policy",
+  "termsOfServiceUrl": "https://www.astrologyapp.net/en/terms-of-use",
+  "keywords": ["astrology", "birth chart", "natal chart", "horoscope", "transits", "solar return", "synastry", "moon calendar"]
+}

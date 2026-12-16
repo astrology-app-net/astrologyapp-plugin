@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "astrologyapp": {
+      "type": "http",
+      "url": "https://www.astrologyapp.net/mcp"
+    }
+  }
+}
