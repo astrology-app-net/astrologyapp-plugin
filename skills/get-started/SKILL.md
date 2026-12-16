@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: First steps with AstrologyApp. Checks which birth charts are connected, helps create the first one and shows what can be asked. Use when the user has just added AstrologyApp, or asks how to start or what it can do.
+description: First steps with AstrologyApp. Checks which birth charts are connected, helps create the first one and shows what can be asked. Use when the user is new to AstrologyApp, or asks how to start or what it can do.
 ---
 
 # Get started with AstrologyApp

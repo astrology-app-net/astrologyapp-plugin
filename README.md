@@ -13,14 +13,11 @@ Ask Claude about your day, your year or your relationships, and get answers work
 
 - **astrologer** skill: which calculations to use for each question, and how to explain them in plain words.
 - **get-started** skill: checks which charts are connected, or helps you create your first one.
-- **AstrologyApp connector** (`https://www.astrologyapp.net/mcp`): the calculations. The plugin itself contains only text.
+- **AstrologyApp connector** (`https://www.astrologyapp.net/mcp`): the calculations.
 
 ## Getting started
 
-1. Add the plugin in Claude.
-2. Connect AstrologyApp under Connectors on the plugin's page.
-3. Sign in to AstrologyApp, or create a free account there.
-4. Ask Claude: "Get me started with AstrologyApp."
+Connect AstrologyApp under Connectors on the plugin's page, and sign in or create a free account. Then ask Claude: "Get me started with AstrologyApp."
 
 ## What needs the Full Map
 
